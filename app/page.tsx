@@ -32,7 +32,7 @@ export default function Home() {
             Get Started
           </a>
           <a
-            href="https://github.com"
+            href="https://github.com/TheDevAhmed/next-dark-starter"
             target="_blank"
             rel="noreferrer"
             className="rounded-lg border border-[#262626] bg-[#141414] px-5 py-2.5 text-sm font-medium text-[#f5f5f5] transition hover:border-[#a3a3a3]"
