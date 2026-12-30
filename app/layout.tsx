@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ToastProvider } from "./components/ToastProvider";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "next-dark-starter",
     description:
-      "Minimal dark-mode Next.js starter with Tailwind CSS v4, Motion, reusable UI primitives, and AI agent guardrails.",
+      "Minimal dark-mode Next-js starter with Tailwind CSS v4, Motion, reusable UI primitives, and AI agent guardrails.",
     url: "https://next-dark-starter.vercel.app",
     siteName: "next-dark-starter",
     type: "website",
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "next-dark-starter",
     description:
-      "Minimal dark-mode Next.js starter with Tailwind CSS v4, Motion, reusable UI primitives, and AI agent guardrails.",
+      "Minimal dark-mode Next-js starter with Tailwind CSS v4, Motion, reusable UI primitives, and AI agent guardrails.",
   },
 };
 
@@ -32,7 +33,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">
+        <ToastProvider>{children}</ToastProvider>
+      </body>
     </html>
   );
 }
