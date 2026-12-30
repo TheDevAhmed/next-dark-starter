@@ -1,3 +1,4 @@
+import Link from "next/link";
 import AccentSwitcher from "./components/AccentSwitcher";
 import CommandPalette from "./components/CommandPalette";
 import CopyCommand from "./components/CopyCommand";
@@ -53,6 +54,9 @@ export default function Home() {
             <a href="#features" className="transition hover:text-[#f5f5f5]">
               Features
             </a>
+            <Link href="/showcase" className="transition hover:text-[#f5f5f5]">
+              Showcase
+            </Link>
             <a href="#quickstart" className="transition hover:text-[#f5f5f5]">
               Quick Start
             </a>
@@ -95,6 +99,12 @@ export default function Home() {
               >
                 Get Started
               </a>
+              <Link
+                href="/showcase"
+                className="rounded-lg border border-[#262626] bg-[#141414] px-5 py-2.5 text-sm font-medium text-[#f5f5f5] transition hover:border-[var(--accent)] hover:text-[var(--accent)]"
+              >
+                Showcase
+              </Link>
               <a
                 href="https://github.com/TheDevAhmed/next-dark-starter"
                 target="_blank"
@@ -157,10 +167,10 @@ export default function Home() {
         <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-4 text-xs text-[#a3a3a3] sm:flex-row">
           <p>MIT Licensed &middot; Maintained by TheDevAhmed</p>
           <div className="flex items-center gap-5">
-            <a
-              href="/api/health"
-              className="transition hover:text-[#f5f5f5]"
-            >
+            <Link href="/showcase" className="transition hover:text-[#f5f5f5]">
+              Showcase
+            </Link>
+            <a href="/api/health" className="transition hover:text-[#f5f5f5]">
               API Health
             </a>
             <a
